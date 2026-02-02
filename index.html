@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chama Aí</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🔥 Chama Aí</h1>
+  <p>Escaneou, chamou, pediu.</p>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <div id="home">
+    <button onclick="abrirTela('cardapio')">📖 Ver Cardápio</button>
+    <button onclick="abrirTela('carrinho')">🛒 Ver Carrinho</button>
+  </div>
+
+  <!-- CARDAPIO -->
+  <div id="cardapio" style="display:none;">
+    <h2>Cardápio</h2>
+
+    <button onclick="adicionarCarrinho('X-Burger')">🍔 X-Burger</button>
+    <button onclick="adicionarCarrinho('Pizza Calabresa')">🍕 Pizza</button>
+    <button onclick="adicionarCarrinho('Refrigerante')">🥤 Refri</button>
+
+    <button onclick="abrirTela('home')">⬅ Voltar</button>
+  </div>
+
+  <!-- CARRINHO -->
+  <div id="carrinho" style="display:none;">
+    <h2>Carrinho</h2>
+
+    <ul id="listaCarrinho"></ul>
+    <h3 id="total">Total: R$ 0</h3>
+
+    <button onclick="abrirTela('home')">⬅ Voltar</button>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
