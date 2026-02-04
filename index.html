@@ -9,38 +9,76 @@
 <body>
 
 <header>
-  <h1>🔥 Chama Aí</h1>
+  <img src="img/logo.png" alt="Chama Aí" class="logo">
   <p>Escaneou, chamou, pediu.</p>
 </header>
 
 <main>
 
   <!-- HOME -->
-  <div id="home">
-    <button onclick="abrirTela('cardapio')">📖 Ver Cardápio</button>
-    <button onclick="abrirTela('carrinho')">🛒 Ver Carrinho</button>
+<div id="home" class="tela">
+  <h1>🔥 Chama Aí</h1>
+
+  <button class="btn" onclick="abrirTela('cardapio')">
+    📖 Ver Cardápio
+  </button>
+
+  <button class="btn" onclick="abrirTela('carrinho')">
+    🛒 Ver Carrinho
+  </button>
+</div>
+
+
+<!-- CARDÁPIO -->
+<div id="cardapio" class="tela" style="display:none;">
+
+  <h2>📖 Cardápio</h2>
+
+  <div class="card">
+    <h3>🍔 X-Burger</h3>
+    <p>R$ 20</p>
+    <button onclick="adicionarCarrinho('X-Burger')">
+      Adicionar
+    </button>
   </div>
 
-  <!-- CARDAPIO -->
-  <div id="cardapio" style="display:none;">
-    <h2>Cardápio</h2>
-
-    <button onclick="adicionarCarrinho('X-Burger')">🍔 X-Burger</button>
-    <button onclick="adicionarCarrinho('Pizza Calabresa')">🍕 Pizza</button>
-    <button onclick="adicionarCarrinho('Refrigerante')">🥤 Refri</button>
-
-    <button onclick="abrirTela('home')">⬅ Voltar</button>
+  <div class="card">
+    <h3>🍕 Pizza Calabresa</h3>
+    <p>R$ 35</p>
+    <button onclick="adicionarCarrinho('Pizza Calabresa')">
+      Adicionar
+    </button>
   </div>
 
-  <!-- CARRINHO -->
-  <div id="carrinho" style="display:none;">
-    <h2>Carrinho</h2>
-
-    <ul id="listaCarrinho"></ul>
-    <h3 id="total">Total: R$ 0</h3>
-
-    <button onclick="abrirTela('home')">⬅ Voltar</button>
+  <div class="card">
+    <h3>🥤 Refrigerante</h3>
+    <p>R$ 6</p>
+    <button onclick="adicionarCarrinho('Refrigerante')">
+      Adicionar
+    </button>
   </div>
+
+  <button class="btn voltar" onclick="abrirTela('home')">
+    ⬅ Voltar
+  </button>
+
+</div>
+
+
+<!-- CARRINHO -->
+<div id="carrinho" class="tela" style="display:none;">
+
+  <h2>🛒 Carrinho</h2>
+
+  <ul id="listaCarrinho"></ul>
+
+  <h3 id="total">Total: R$ 0</h3>
+
+  <button class="btn voltar" onclick="abrirTela('home')">
+    ⬅ Voltar
+  </button>
+
+</div>
 
 </main>
 

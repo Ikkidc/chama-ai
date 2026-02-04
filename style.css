@@ -1,17 +1,92 @@
+:root {
+  --verde-principal: #1FA463;
+  --verde-escuro: #157347;
+  --amarelo: #FFC107;
+  --fundo-escuro: #0f172a;
+  --texto-claro: #f8fafc;
+}
+
 body {
-    font-family: Arial;
-    text-align: center;
-    background: #f5f5f5;
-  }
-  
-  button {
-    display: block;
-    margin: 10px auto;
-    padding: 15px;
-    font-size: 18px;
-    border-radius: 20px;
-    border: none;
-    background: #1FA463;
-    color: white;
-  }
-  
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: var(--texto-claro);
+  text-align: center;
+}
+
+.tela{
+  padding: 30px;
+}
+
+.btn {
+  background: var(--verde-principal);
+  border: none;
+  padding: 15px 22px;
+  margin: 10px;
+  border-radius: 999px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--verde-escuro);
+  transform: scale(1.03);
+}
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 320px;
+  border-radius: 18px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  color: var(--amarelo);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.card button{
+  background: #22c55e;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+.logo {
+  max-width: 260px;   /* desktop */
+  width: 80%;         /* celular */
+  height: auto;
+  margin: 30px auto 15px;
+  display: block;
+}
+
+
+.slogan {
+  color: #cbd5e1;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+#listaCarrinho li {
+  list-style: none;
+  margin: 8px 0;
+}
+
+#listaCarrinho button {
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
